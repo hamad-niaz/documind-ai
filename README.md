@@ -1,6 +1,7 @@
 # DocMind: Document Q&A with RAG
 
-![demo](docs/screenshot.png)
+
+DocMind lets you ask questions about PDF, TXT and DOCX files and get answers with source citations (filename and page). It uses retrieval-augmented generation: relevant text chunks are found with semantic search and passed to an open-source LLM, which is told to answer only from that context.
 
 <p align="center">
   <img src="data/docs/demo-1.png" width="48%" alt="Answer with citations">
@@ -10,7 +11,6 @@
 **Live demo:** LIVE_URL
 (The free host puts the app to sleep after some hours of no traffic. If it shows a wake-up button, click it and wait a minute.)
 
-DocMind lets you ask questions about PDF, TXT and DOCX files and get answers with source citations (filename and page). It uses retrieval-augmented generation: relevant text chunks are found with semantic search and passed to an open-source LLM, which is told to answer only from that context.
 
 ## Features
 
