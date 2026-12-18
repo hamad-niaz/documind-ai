@@ -1,0 +1,43 @@
+[
+  {
+    "chunk_size": 400,
+    "overlap": 60,
+    "num_chunks": 144,
+    "hit@1": 0.7,
+    "hit@3": 0.85,
+    "hit@5": 0.85,
+    "mrr": 0.775,
+    "misses": [
+      "What is the inner-layer size of the position-wise feed-forward network?",
+      "Which kind of functions does the model use to inject information about token order?",
+      "What future work do the authors mention for handling very large inputs?"
+    ]
+  },
+  {
+    "chunk_size": 600,
+    "overlap": 100,
+    "num_chunks": 94,
+    "hit@1": 0.55,
+    "hit@3": 0.8,
+    "hit@5": 0.85,
+    "mrr": 0.677,
+    "misses": [
+      "What is the inner-layer size of the position-wise feed-forward network?",
+      "Which kind of functions does the model use to inject information about token order?",
+      "What future work do the authors mention for handling very large inputs?"
+    ]
+  },
+  {
+    "chunk_size": 800,
+    "overlap": 120,
+    "num_chunks": 68,
+    "hit@1": 0.55,
+    "hit@3": 0.7,
+    "hit@5": 0.9,
+    "mrr": 0.662,
+    "misses": [
+      "What is the inner-layer size of the position-wise feed-forward network?",
+      "What future work do the authors mention for handling very large inputs?"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {"question": "What BLEU score did the best model reach on the English-to-German translation benchmark?", "source": "file_simple.pdf", "keyword": "28.4"},
+  {"question": "What BLEU score did the single model reach on English-to-French translation?", "source": "file_simple.pdf", "keyword": "41.8"},
+  {"question": "How many identical layers make up the encoder stack?", "source": "file_simple.pdf", "keyword": "identical layers"},
+  {"question": "How many attention heads run in parallel inside multi-head attention?", "source": "file_simple.pdf", "keyword": "parallel attention layers"},
+  {"question": "What is the inner-layer size of the position-wise feed-forward network?", "source": "file_simple.pdf", "keyword": "2048"},
+  {"question": "Which kind of functions does the model use to inject information about token order?", "source": "file_simple.pdf", "keyword": "sine and cosine"},
+  {"question": "Which GPUs were used to train the models?", "source": "file_simple.pdf", "keyword": "P100"},
+  {"question": "How many sentence pairs were in the English-German training dataset?", "source": "file_simple.pdf", "keyword": "4.5 million"},
+  {"question": "How large was the English-French training dataset?", "source": "file_simple.pdf", "keyword": "36M"},
+  {"question": "How many warmup steps were used in the learning rate schedule?", "source": "file_simple.pdf", "keyword": "4000"},
+  {"question": "Which regularization technique makes the model less certain during training and hurts perplexity?", "source": "file_simple.pdf", "keyword": "label smoothing"},
+  {"question": "In which toolkit was the code released?", "source": "file_simple.pdf", "keyword": "tensor2tensor"},
+  {"question": "Which text corpus was used for the parsing experiments?", "source": "file_simple.pdf", "keyword": "Penn Treebank"},
+  {"question": "Which decoding setting was used during beam search to control output length?", "source": "file_simple.pdf", "keyword": "length penalty"},
+  {"question": "How long did one training step take for the base model?", "source": "file_simple.pdf", "keyword": "0.4 seconds"},
+  {"question": "How many training steps did the big model run?", "source": "file_simple.pdf", "keyword": "300,000"},
+  {"question": "What future work do the authors mention for handling very large inputs?", "source": "file_simple.pdf", "keyword": "restricted attention"},
+  {"question": "Which property do the authors compare across layer types, describing how far signals travel between positions?", "source": "file_simple.pdf", "keyword": "path length"},
+  {"question": "Which research group are the authors affiliated with?", "source": "file_simple.pdf", "keyword": "google brain"},
+  {"question": "How many tokens were in the shared vocabulary for English-German?", "source": "file_simple.pdf", "keyword": "37000"}
+]

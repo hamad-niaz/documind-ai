@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What BLEU score did the best model reach on the English-to-German translation benchmark?",
+    "keyword": "28.4",
+    "answer": "The best model achieved a BLEU score of **28.4** on the WMT 2014 English‑to‑German translation benchmark【2】【5】.",
+    "label": "correct"
+  },
+  {
+    "question": "What BLEU score did the single model reach on English-to-French translation?",
+    "keyword": "41.8",
+    "answer": "The single model achieved a BLEU score of **41.8** on the WMT 2014 English‑to‑French translation task【1】.",
+    "label": "correct"
+  },
+  {
+    "question": "How many identical layers make up the encoder stack?",
+    "keyword": "identical layers",
+    "answer": "The encoder stack is composed of **six identical layers**【1】【2】.",
+    "label": ""
+  },
+  {
+    "question": "How many attention heads run in parallel inside multi-head attention?",
+    "keyword": "parallel attention layers",
+    "answer": "The multi‑head attention mechanism runs **8 attention heads in parallel**【1】【2】.",
+    "label": ""
+  },
+  {
+    "question": "What is the inner-layer size of the position-wise feed-forward network?",
+    "keyword": "2048",
+    "answer": "I could not find it in the documents.",
+    "label": ""
+  },
+  {
+    "question": "Which kind of functions does the model use to inject information about token order?",
+    "keyword": "sine and cosine",
+    "answer": "The model injects token‑order information by adding **positional encodings** to the input embeddings at the bottoms of the encoder and decoder stacks【1】.",
+    "label": ""
+  },
+  {
+    "question": "Which GPUs were used to train the models?",
+    "keyword": "P100",
+    "answer": "The models were trained on **8 NVIDIA P100 GPUs**【2】【3】.",
+    "label": ""
+  },
+  {
+    "question": "How many sentence pairs were in the English-German training dataset?",
+    "keyword": "4.5 million",
+    "answer": "The English‑German training dataset contained about **4.5 million sentence pairs**【1】.",
+    "label": ""
+  },
+  {
+    "question": "How large was the English-French training dataset?",
+    "keyword": "36M",
+    "answer": "The English‑French training set was the WMT 2014 English‑French corpus, which contains about **36 million sentence pairs**【1】.",
+    "label": ""
+  },
+  {
+    "question": "How many warmup steps were used in the learning rate schedule?",
+    "keyword": "4000",
+    "answer": "The learning‑rate schedule used **4,000 warm‑up steps** [1].",
+    "label": ""
+  },
+  {
+    "question": "Which regularization technique makes the model less certain during training and hurts perplexity?",
+    "keyword": "label smoothing",
+    "answer": "The regularization technique that makes the model less certain during training and hurts perplexity is **label smoothing**【2】.",
+    "label": ""
+  },
+  {
+    "question": "In which toolkit was the code released?",
+    "keyword": "tensor2tensor",
+    "answer": "The code was released in the **tensor2tensor** toolkit【1】【2】.",
+    "label": ""
+  },
+  {
+    "question": "Which text corpus was used for the parsing experiments?",
+    "keyword": "Penn Treebank",
+    "answer": "The parsing experiments were conducted on the **Penn Treebank** corpus (specifically the WSJ portion, about 40 K training sentences)【3】【4】.",
+    "label": ""
+  },
+  {
+    "question": "Which decoding setting was used during beam search to control output length?",
+    "keyword": "length penalty",
+    "answer": "The decoding setting used during beam search was to cap the generated sequence at a maximum length of **input length + 50 tokens**, terminating early when a complete hypothesis is found [2].",
+    "label": ""
+  },
+  {
+    "question": "How long did one training step take for the base model?",
+    "keyword": "0.4 seconds",
+    "answer": "One training step for the base model took about **0.4 seconds**【1】【5】.",
+    "label": ""
+  },
+  {
+    "question": "How many training steps did the big model run?",
+    "keyword": "300,000",
+    "answer": "The big model was trained for **300,000 training steps**【1】.",
+    "label": ""
+  },
+  {
+    "question": "What future work do the authors mention for handling very large inputs?",
+    "keyword": "restricted attention",
+    "answer": "The authors suggest that for very long sequences (e.g., very large inputs) a future direction is to limit the scope of self‑attention to a local neighbourhood around each output position.  By restricting self‑attention to a window of size \\(r\\) in the input, the maximum path length can be reduced to \\(O(n/r)\\), improving computational performance for tasks involving very long sequences [3].",
+    "label": ""
+  },
+  {
+    "question": "Which property do the authors compare across layer types, describing how far signals travel between positions?",
+    "keyword": "path length",
+    "answer": "The authors compare the **maximum path length** between any two input and output positions, which indicates how far signals must travel across the network for different layer types【3】.",
+    "label": ""
+  },
+  {
+    "question": "Which research group are the authors affiliated with?",
+    "keyword": "google brain",
+    "answer": "The authors are affiliated with Google’s research teams: Ashish Vaswani and Noam Shazeer are from **Google Brain**, while Niki Parmar, Jakob Uszkoreit, and Llion Jones are from **Google Research**【1】.",
+    "label": ""
+  },
+  {
+    "question": "How many tokens were in the shared vocabulary for English-German?",
+    "keyword": "37000",
+    "answer": "The shared source‑target vocabulary for the English‑German model contained about **37,000 tokens**【3】.",
+    "label": ""
+  }
+]
