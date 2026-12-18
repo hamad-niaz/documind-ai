@@ -2,11 +2,11 @@
 
 ![demo](docs/screenshot.png)
 
-
 <p align="center">
-  <img src="docs/demo-1.png" width="48%" alt="Answer with citations">
-  <img src="docs/demo-2.png" width="48%" alt="Source cards with page numbers">
+  <img src="data/docs/demo-1.png" width="48%" alt="Answer with citations">
+  <img src="data/docs/demo-2.png" width="48%" alt="Source cards with page numbers">
 </p>
+
 **Live demo:** LIVE_URL
 (The free host puts the app to sleep after some hours of no traffic. If it shows a wake-up button, click it and wait a minute.)
 
